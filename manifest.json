@@ -1,7 +1,7 @@
 {
   "id": "coin-vault-hub",
   "name": "Coin Vault Hub",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "minAppVersion": "1.7.0",
   "description": "Markdown-first personal finance hub: monthly close, installments, shared expenses, 12-month cashflow projection, card limits, goals, and visual wishlist.",
   "author": "Lopezp51",

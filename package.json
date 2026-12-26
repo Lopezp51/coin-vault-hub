@@ -1,6 +1,6 @@
 {
   "name": "coin-vault-hub",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Markdown-first personal finance hub plugin for Obsidian (installments, monthly close, shared expenses, 12-month cashflow projection, card limits, goals, and visual wishlist).",
   "main": "main.js",
   "scripts": {
