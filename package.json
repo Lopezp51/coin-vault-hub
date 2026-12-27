@@ -1,0 +1,36 @@
+{
+  "name": "coin-vault-hub",
+  "version": "1.0.0",
+  "description": "Markdown-first personal finance hub plugin for Obsidian (installments, monthly close, shared expenses, 12-month cashflow projection, card limits, goals, and visual wishlist).",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "node esbuild.config.mjs production",
+    "typecheck": "tsc --noEmit --skipLibCheck",
+    "test": "node --import ./tests/_loader.mjs --test tests/*.test.mjs",
+    "check": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "personal-finance",
+    "markdown",
+    "budget",
+    "cashflow"
+  ],
+  "author": "Lopezp51",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "builtin-modules": "^4.0.0",
+    "esbuild": "^0.25.0",
+    "obsidian": "latest",
+    "typescript": "^5.7.3"
+  }
+}
