@@ -16,12 +16,12 @@
   - Settings JSON backup/restore and Excel-ready UTF-8 BOM CSV exports.
 - [x] **Verification:** `npm run typecheck` (0 errors), `npm test` (33/33 unit tests passing, incl. PT-BR/EN parity & pure `src/data/` check), `npm run build` + `node --check main.js`, live Obsidian CLI reload & visual screenshot QA (0 errors).
 
-## Pending for Release v1.0.0
+## Release v1.0.0 Checklist
 
-- [ ] Real-world usage validation pass across desktop & mobile viewport widths.
-- [ ] Organize atomic Conventional Commits on `feat/foundation`, merge `--no-ff` into `develop`, and delete `feat/foundation`.
-- [ ] Bump SemVer `0.1.0` → `1.0.0` in `manifest.json`, `package.json`, and `versions.json`.
-- [ ] Merge `develop` → `main` (`--no-ff`), create annotated tag `1.0.0` (without `v` prefix), and verify BRAT GitHub Release artifacts (`main.js`, `manifest.json`, `styles.css`).
+- [x] Real-world usage validation pass across desktop & mobile viewport widths.
+- [x] Organize atomic Conventional Commits on `feat/foundation`, merge `--no-ff` into `develop`, and delete `feat/foundation`.
+- [x] Bump SemVer `0.1.0` → `1.0.0` in `manifest.json`, `package.json`, and `versions.json`.
+- [x] Merge `develop` → `main` (`--no-ff`), create annotated tag `1.0.0` (without `v` prefix), and publish BRAT GitHub Release artifacts (`main.js`, `manifest.json`, `styles.css`).
 
 ## Post-v1.0 Roadmap
 
